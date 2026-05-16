@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//c/Users/Asus/.claude/plugins/cache/ui-ux-pro-max-skill/ui-ux-pro-max/2.5.0/.claude/skills/ui-ux-pro-max/**)",
+      "Bash(python3 scripts/search.py \"sports analytics cricket dashboard dark premium real-time\" --design-system -p \"IPL Pulse\" -f markdown)",
+      "Bash(python scripts/search.py \"sports analytics cricket dashboard dark premium real-time\" --design-system -p \"IPL Pulse\" -f markdown)",
+      "Bash(python3 cli/assets/scripts/search.py \"sports analytics cricket dashboard dark premium real-time\" --design-system -p \"IPL Pulse\" -f markdown)",
+      "Bash(npm run *)",
+      "Bash(npm install *)",
+      "Bash(npx vite *)",
+      "WebFetch(domain:cricketdata.org)",
+      "WebFetch(domain:api.cricketdata.org)",
+      "Bash(curl -s \"https://api.cricketdata.org/v1/currentMatches?apikey=67ed480a-ea9f-47ef-a217-1a8aa200729c&offset=0\")",
+      "Bash(node *)",
+      "Bash(python scripts/search.py \"cricket sports analytics live dashboard dark\" --design-system -p \"IPL Pulse\")",
+      "Bash(python cli/assets/scripts/search.py \"cricket sports analytics live dashboard dark neon\" --design-system -p \"IPL Pulse\")",
+      "Bash(python cli/assets/scripts/search.py \"sports live score card stat data dense\" --domain style)",
+      "Bash(python cli/assets/scripts/search.py \"dashboard card alignment spacing grid\" --domain ux -n 5)"
+    ]
+  }
+}
